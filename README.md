@@ -11,13 +11,13 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🧠 `whoami`
+## Who am I?
 
 <img src="./assets/terminal.svg" width="100%" alt="ML Engineer at Code Savanna, AI Engineer at Polaris AI Cloud, founder of Kapita and Aspira, co-host of GrindCast ZM. Open to new projects." />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured builds
+## Featured builds
 
 <p align="center">
   <a href="https://www.kapita.online/"><img src="./assets/card-kapita.svg" width="49%" alt="Kapita" /></a>
@@ -34,7 +34,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Toolbox
+##  Toolbox
 
 <div align="center">
 
@@ -54,13 +54,13 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🗺️ Journey
+##  Journey
 
 <img src="./assets/journey.svg" width="100%" alt="2020 Go Ye Therefore, 2023 BongoHive and ZISD, 2024 Code Savanna and Polaris AI Cloud, now Kapita and GrindCast, next Aspira" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub pulse
+##  GitHub pulse
 
 <div align="center">
 
